@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login — NP Web Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar scrolled">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">NP</span> NP Web Studio</a>
+    <ul class="nav-links" style="display:flex;">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="register.html">Register</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://wa.me/918200415499" target="_blank" rel="noopener" class="btn btn-primary btn-sm">WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero-bg" style="position:fixed;">
+  <div class="mesh mesh-1"></div>
+  <div class="mesh mesh-2"></div>
+</div>
+
+<main class="auth-page">
+  <div class="auth-card reveal in">
+    <span class="eyebrow">Welcome Back</span>
+    <h2>Login to your account</h2>
+    <p>Access your project dashboard and track progress.</p>
+
+    <form id="loginForm">
+      <div class="field"><label>Email</label><input type="email" id="loginEmail" required placeholder="you@example.com"></div>
+      <div class="field"><label>Password</label><input type="password" id="loginPassword" required placeholder="Your password"></div>
+      <div class="auth-link-row">
+        <label class="check-row" style="margin-bottom:0;"><input type="checkbox"> Remember me</label>
+        <a href="#" id="forgotLink" style="color:var(--cyan);">Forgot password?</a>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Login</button>
+      <div class="form-msg" id="loginMsg"></div>
+    </form>
+
+    <p class="auth-foot">Don't have an account? <a href="register.html">Register here</a></p>
+  </div>
+</main>
+
+<script src="script.js"></script>
+<script>
+  document.getElementById('forgotLink').addEventListener('click', function(e){
+    e.preventDefault();
+    window.open('https://wa.me/918200415499?text=Hello%20Nayan%2C%20I%20forgot%20my%20password%2C%20please%20help.', '_blank');
+  });
+</script>
+</body>
+</html>

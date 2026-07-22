@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NP Web Studio — Professional Website Development for Every Business</title>
+<meta name="description" content="NP Web Studio by Nayan Prajapati — premium, affordable, fully responsive websites for every business.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div id="loader">
+  <div class="loader-logo">NP<span class="grad-text">Web</span>Studio</div>
+  <div class="loader-bar"><div class="loader-bar-inner"></div></div>
+</div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar" id="navbar">
+  <div class="container nav-inner">
+    <a href="#home" class="logo"><span class="logo-mark">NP</span> NP Web Studio</a>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#demo">Demo</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+
+    <div class="nav-cta">
+      <a href="register.html" class="btn btn-glass btn-sm">Register</a>
+      <a href="https://wa.me/918200415499" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Order Now</a>
+    </div>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ================= HOME / HERO ================= -->
+<header class="hero" id="home">
+  <div class="hero-bg">
+    <div class="mesh mesh-1"></div>
+    <div class="mesh mesh-2"></div>
+    <div class="mesh mesh-3"></div>
+    <div class="grid-overlay"></div>
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+    <div class="shape shape-3"></div>
+    <div class="shape shape-4"></div>
+  </div>
+
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">NP Web Studio</span>
+      <h1>Build Your <span class="grad-text">Dream Website</span><br>
+        <span class="typed-wrap">for <span id="typedText"></span><span class="typed-cursor">&nbsp;</span></span>
+      </h1>
+      <p class="hero-sub">Professional websites for every business. Modern design, fast performance and a premium feel — delivered by NP Web Studio, built and led by Nayan Prajapati.</p>
+
+      <div class="hero-btns">
+        <a href="#demo" class="btn btn-primary">View Demo</a>
+        <a href="#pricing" class="btn btn-glass">Pricing</a>
+        <a href="https://wa.me/918200415499?text=Hello%20Nayan%2C%20I%20want%20a%20website%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-glass">Contact Now</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat"><b><span class="counter" data-target="120">0</span>+</b><span>Websites Delivered</span></div>
+        <div class="stat"><b><span class="counter" data-target="18">0</span></b><span>Business Categories</span></div>
+        <div class="stat"><b><span class="counter" data-target="98">0</span>%</b><span>Client Satisfaction</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="browser-mock">
+        <div class="browser-bar">
+          <span></span><span></span><span></span>
+          <div class="browser-url">npwebstudio.in</div>
+        </div>
+        <div class="browser-body" id="codeTyper"></div>
+      </div>
+    </div>
+  </div>
+
+  <svg class="wave-divider" viewBox="0 0 1440 100" preserveAspectRatio="none"><path d="M0,40 C360,100 1080,0 1440,50 L1440,100 L0,100 Z"></path></svg>
+</header>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about">
+  <div class="container">
+    <div class="about-wrap">
+      <div class="about-visual reveal">
+        <div class="about-card c1"><span class="num">01</span><h4>Modern Design</h4><p>Interfaces that feel current, not templated.</p></div>
+        <div class="about-card c2"><span class="num">02</span><h4>Fast Performance</h4><p>Lightweight code, quick load times.</p></div>
+        <div class="about-card c3"><span class="num">03</span><h4>Real Support</h4><p>Guidance long after delivery.</p></div>
+      </div>
+      <div class="about-copy reveal">
+        <span class="eyebrow">About NP Web Studio</span>
+        <h2>I design and build websites that make businesses look premium online.</h2>
+        <p>I'm Nayan Prajapati, the developer behind NP Web Studio. I build clean, responsive, high-performing websites tailored to your brand — without bloated frameworks or unnecessary complexity, so your site stays fast, affordable and easy to maintain.</p>
+        <ul class="about-list">
+          <li><span class="check">✓</span> Modern Design</li>
+          <li><span class="check">✓</span> Fast Performance</li>
+          <li><span class="check">✓</span> Responsive Design</li>
+          <li><span class="check">✓</span> SEO Friendly</li>
+          <li><span class="check">✓</span> Affordable Pricing</li>
+          <li><span class="check">✓</span> Ongoing Support</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section" id="services" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">What I Build</span>
+      <h2>Services for every kind of business</h2>
+      <p>From single-page landing sites to full multi-page platforms — every website is designed around what your business actually needs.</p>
+    </div>
+
+    <div class="grid grid-4" id="servicesGrid">
+      <!-- service cards injected by JS from data array to keep markup DRY -->
+    </div>
+  </div>
+</section>
+
+<!-- ================= DEMO WEBSITES ================= -->
+<section class="section" id="demo">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Live Direction</span>
+      <h2>See the style your website could have</h2>
+      <p>Preview cards below show the design direction for each industry — layout, tone and structure your finished site can follow.</p>
+    </div>
+
+    <div class="grid grid-3" id="demoGrid"></div>
+
+    <p class="demo-note">Your website will look premium like these demos and will be customized using your business name, logo and colours.</p>
+  </div>
+</section>
+
+<!-- ================= PRICING ================= -->
+<section class="section" id="pricing" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Pricing</span>
+      <h2>Simple plans, transparent pricing</h2>
+      <p>Choose the plan that matches your business stage. Every plan includes a fully responsive, professionally designed website.</p>
+    </div>
+
+    <div class="grid grid-3">
+      <div class="glass-card pricing-card reveal">
+        <h3>Basic</h3>
+        <div class="price">₹2,999</div>
+        <p class="price-note">Delivery in 3–5 Days</p>
+        <ul class="feature-list">
+          <li>✓ 5 Pages</li>
+          <li>✓ Fully Responsive</li>
+          <li>✓ WhatsApp Button</li>
+          <li>✓ Contact Form</li>
+          <li>✓ Gallery</li>
+          <li>✓ Google Map</li>
+          <li>✓ Basic SEO</li>
+          <li>✓ Social Links</li>
+        </ul>
+        <a href="https://wa.me/918200415499?text=Hello%20Nayan%2C%20I%20want%20the%20BASIC%20plan%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-glass btn-block">Choose Plan</a>
+      </div>
+
+      <div class="glass-card pricing-card featured reveal">
+        <span class="pricing-badge">Most Popular</span>
+        <h3>Advanced</h3>
+        <div class="price">₹7,999</div>
+        <p class="price-note">Delivery in 5–7 Days</p>
+        <ul class="feature-list">
+          <li>✓ Everything in Basic</li>
+          <li>✓ 15 Pages</li>
+          <li>✓ Login UI</li>
+          <li>✓ Dashboard UI</li>
+          <li>✓ Blog Section</li>
+          <li>✓ Testimonials</li>
+          <li>✓ Smooth Animations</li>
+          <li>✓ Premium Design</li>
+        </ul>
+        <a href="https://wa.me/918200415499?text=Hello%20Nayan%2C%20I%20want%20the%20ADVANCED%20plan%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-primary btn-block">Order Now</a>
+      </div>
+
+      <div class="glass-card pricing-card reveal">
+        <h3>Premium</h3>
+        <div class="price">₹14,999</div>
+        <p class="price-note">Delivery in 7–10 Days</p>
+        <ul class="feature-list">
+          <li>✓ Everything in Advanced</li>
+          <li>✓ Unlimited Pages</li>
+          <li>✓ Custom Dashboard UI</li>
+          <li>✓ Appointment UI</li>
+          <li>✓ Payment UI</li>
+          <li>✓ Analytics UI</li>
+          <li>✓ AI Chat UI</li>
+          <li>✓ Lifetime Guidance</li>
+        </ul>
+        <a href="https://wa.me/918200415499?text=Hello%20Nayan%2C%20I%20want%20the%20PREMIUM%20plan%20for%20my%20business." target="_blank" rel="noopener" class="btn btn-glass btn-block">Contact</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PORTFOLIO ================= -->
+<section class="section" id="portfolio">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Portfolio</span>
+      <h2>A look at recent design work</h2>
+      <p>Filter by category to see the type of site closest to what you have in mind.</p>
+    </div>
+
+    <div class="filter-bar center" id="filterBar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="business">Business</button>
+      <button class="filter-btn" data-filter="restaurant">Restaurant</button>
+      <button class="filter-btn" data-filter="portfolio">Portfolio</button>
+      <button class="filter-btn" data-filter="health">Health</button>
+      <button class="filter-btn" data-filter="ecommerce">Ecommerce</button>
+    </div>
+
+    <div class="folio-grid" id="folioGrid"></div>
+  </div>
+</section>
+
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightboxClose">&times;</span>
+  <div class="lightbox-inner" id="lightboxInner"></div>
+</div>
+
+<!-- ================= WHY CHOOSE ME ================= -->
+<section class="section" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Why NP Web Studio</span>
+      <h2>Reasons businesses choose to work with me</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="glass-card why-card reveal"><div class="big-num grad-text"><span class="counter" data-target="100">0</span>+</div><h3>Designs Delivered</h3><p>A growing library of layouts across industries.</p></div>
+      <div class="glass-card why-card reveal"><div class="big-num grad-text">100%</div><h3>Responsive</h3><p>Every site tested across devices before delivery.</p></div>
+      <div class="glass-card why-card reveal"><div class="big-num grad-text">⚡</div><h3>Fast Loading</h3><p>Lightweight, framework-free code by default.</p></div>
+      <div class="glass-card why-card reveal"><div class="big-num grad-text">₹</div><h3>Affordable</h3><p>Transparent pricing with no hidden charges.</p></div>
+      <div class="glass-card why-card reveal"><div class="big-num grad-text">✦</div><h3>Premium UI</h3><p>Glassmorphism, motion and detail that feels expensive.</p></div>
+      <div class="glass-card why-card reveal"><div class="big-num grad-text">24/7</div><h3>Support</h3><p>Direct WhatsApp access after your site goes live.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Testimonials</span>
+      <h2>What clients say</h2>
+    </div>
+
+    <div class="testi-track-wrap">
+      <div class="testi-track" id="testiTrack">
+
+        <div class="testi-slide"><div class="glass-card testi-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"NP Web Studio delivered our restaurant site faster than promised and it looks genuinely premium."</p>
+          <div class="testi-person"><div class="initials">RK</div><div><b>Ravi Kumar</b><span>Restaurant Owner</span></div></div>
+        </div></div>
+
+        <div class="testi-slide"><div class="glass-card testi-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Clean dashboard, smooth animations, and the pricing was very fair for the quality."</p>
+          <div class="testi-person"><div class="initials">SP</div><div><b>Sneha Patel</b><span>Salon Owner</span></div></div>
+        </div></div>
+
+        <div class="testi-slide"><div class="glass-card testi-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Our clinic finally has a website that matches how professional our staff actually is."</p>
+          <div class="testi-person"><div class="initials">DM</div><div><b>Dr. Mehta</b><span>Clinic Owner</span></div></div>
+        </div></div>
+
+        <div class="testi-slide"><div class="glass-card testi-card">
+          <div class="stars">★★★★★</div>
+          <p class="quote">"Communication was smooth throughout and the final build matched the demo exactly."</p>
+          <div class="testi-person"><div class="initials">AJ</div><div><b>Amit Joshi</b><span>Real Estate Agent</span></div></div>
+        </div></div>
+
+      </div>
+    </div>
+    <div class="testi-dots" id="testiDots"></div>
+  </div>
+</section>
+
+<!-- ================= FAQ ================= -->
+<section class="section" id="faq" style="background:var(--bg-1);">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">FAQ</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-list" id="faqList"></div>
+  </div>
+</section>
+
+<!-- ================= WARNING / IMPORTANT NOTICE ================= -->
+<section class="section-tight">
+  <div class="container">
+    <div class="warning-box reveal">
+      <h3>⚠ Important Notice</h3>
+      <ul>
+        <li>Prices may change based on project scope.</li>
+        <li>Domain &amp; hosting are not included in package pricing.</li>
+        <li>Advance payment is required to begin work.</li>
+        <li>Delivery time depends on project complexity.</li>
+        <li>No illegal, fraudulent, or restricted-category websites are built.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-head center">
+      <span class="eyebrow">Contact</span>
+      <h2>Let's build your website</h2>
+      <p>Reach out directly or send a message below — I usually reply within a few hours.</p>
+    </div>
+
+    <div class="contact-wrap">
+      <div class="contact-info-card">
+        <a href="https://wa.me/918200415499?text=Hello%20Nayan%2C%20I%20want%20a%20website%20for%20my%20business." target="_blank" rel="noopener" class="contact-method">
+          <div class="icon">💬</div>
+          <div><b>WhatsApp</b><span>+91 82004 15499</span></div>
+        </a>
+        <a href="mailto:nayanprajapati7253@gmail.com" class="contact-method">
+          <div class="icon">✉</div>
+          <div><b>Email</b><span>nayanprajapati7253@gmail.com</span></div>
+        </a>
+        <div class="contact-method">
+          <div class="icon">🏢</div>
+          <div><b>NP Web Studio</b><span>Professional Website Development</span></div>
+        </div>
+      </div>
+
+      <form class="glass-card contact-form" id="contactForm">
+        <div class="field-row">
+          <div class="field"><label>Name</label><input type="text" required placeholder="Your name"></div>
+          <div class="field"><label>Phone</label><input type="tel" required placeholder="Your phone number"></div>
+        </div>
+        <div class="field"><label>Email</label><input type="email" required placeholder="you@example.com"></div>
+        <div class="field"><label>Message</label><textarea required placeholder="Tell me about your business and what you need..."></textarea></div>
+        <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+        <div class="form-msg" id="contactMsg"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo"><span class="logo-mark">NP</span> NP Web Studio</a>
+        <p>Professional Website Development for Every Business. Modern design, fast performance, honest pricing.</p>
+        <div class="social-row">
+          <a href="https://wa.me/918200415499" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+          <a href="mailto:nayanprajapati7253@gmail.com" aria-label="Email">✉</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="LinkedIn">in</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#demo">Demo</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Account</h4>
+        <ul>
+          <li><a href="register.html">Register</a></li>
+          <li><a href="login.html">Login</a></li>
+          <li><a href="dashboard.html">Dashboard</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Get in touch</h4>
+        <ul>
+          <li><a href="https://wa.me/918200415499" target="_blank" rel="noopener">+91 82004 15499</a></li>
+          <li><a href="mailto:nayanprajapati7253@gmail.com">nayanprajapati7253@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 NP Web Studio. All rights reserved.</span>
+      <span>Built by Nayan Prajapati — HTML, CSS &amp; JavaScript.</span>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/918200415499?text=Hello%20Nayan%2C%20I%20want%20a%20website%20for%20my%20business." target="_blank" rel="noopener" class="wa-float" aria-label="Chat on WhatsApp">💬</a>
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>

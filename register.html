@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Register — NP Web Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar scrolled">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">NP</span> NP Web Studio</a>
+    <ul class="nav-links" style="display:flex;">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="https://wa.me/918200415499" target="_blank" rel="noopener" class="btn btn-primary btn-sm">WhatsApp</a>
+    </div>
+  </div>
+</nav>
+
+<div class="hero-bg" style="position:fixed;">
+  <div class="mesh mesh-1"></div>
+  <div class="mesh mesh-2"></div>
+</div>
+
+<main class="auth-page">
+  <div class="auth-card reveal in">
+    <span class="eyebrow">Create Account</span>
+    <h2>Register your business</h2>
+    <p>Set up your account to track your website project and dashboard.</p>
+
+    <form id="registerForm">
+      <div class="field-row">
+        <div class="field"><label>Full Name</label><input type="text" id="regName" required placeholder="Your full name"></div>
+        <div class="field"><label>Business Name</label><input type="text" id="regBusiness" required placeholder="Your business name"></div>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Email</label><input type="email" id="regEmail" required placeholder="you@example.com"></div>
+        <div class="field"><label>Phone</label><input type="tel" id="regPhone" required placeholder="10-digit number"></div>
+      </div>
+      <div class="field">
+        <label>Business Type</label>
+        <select id="regType" required>
+          <option value="">Select business type</option>
+          <option>Business</option><option>Portfolio</option><option>Restaurant</option><option>School</option>
+          <option>Hospital</option><option>Gym</option><option>Real Estate</option><option>Travel</option>
+          <option>Salon</option><option>Doctor</option><option>Lawyer</option><option>Cafe</option>
+          <option>Construction</option><option>Blog</option><option>News</option><option>Ecommerce</option>
+        </select>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Password</label><input type="password" id="regPassword" required minlength="6" placeholder="Minimum 6 characters"></div>
+        <div class="field"><label>Confirm Password</label><input type="password" id="regConfirm" required minlength="6" placeholder="Re-enter password"></div>
+      </div>
+      <label class="check-row"><input type="checkbox" required> I agree to the terms and understand domain &amp; hosting are not included.</label>
+      <button type="submit" class="btn btn-primary btn-block">Register</button>
+      <div class="form-msg" id="registerMsg"></div>
+    </form>
+
+    <p class="auth-foot">Already have an account? <a href="login.html">Login here</a></p>
+  </div>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>

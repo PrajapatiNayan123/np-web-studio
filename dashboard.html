@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard — NP Web Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar scrolled">
+  <div class="container nav-inner">
+    <a href="index.html" class="logo"><span class="logo-mark">NP</span> NP Web Studio</a>
+    <ul class="nav-links" style="display:flex;">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <button id="logoutBtn" class="btn btn-glass btn-sm">Logout</button>
+    </div>
+  </div>
+</nav>
+
+<main class="dash-wrap container" id="dashRoot">
+  <div class="dash-top">
+    <div>
+      <span class="eyebrow">Dashboard</span>
+      <h1>Welcome, <span class="grad-text" id="dashUserName">User</span></h1>
+    </div>
+    <span class="status-pill"><span class="dot-live"></span> <span id="dashStatus">Requirement Gathering</span></span>
+  </div>
+
+  <div class="dash-grid">
+    <div class="glass-card">
+      <div class="profile-card">
+        <div class="avatar" id="dashAvatar">U</div>
+        <div>
+          <h3 id="dashBusiness" style="font-size:18px;">Your Business</h3>
+          <p style="font-size:13px;color:var(--text-low);">Package: <strong id="dashPackage" style="color:var(--text-hi);">Not Selected</strong></p>
+        </div>
+      </div>
+
+      <div style="margin-top:26px;">
+        <div style="display:flex;justify-content:space-between;font-size:13px;color:var(--text-mid);">
+          <span>Project Progress</span><span id="dashProgressLabel">15%</span>
+        </div>
+        <div class="progress-outer"><div class="progress-inner" id="dashProgress" style="width:15%;"></div></div>
+      </div>
+
+      <h4 style="margin-top:30px;margin-bottom:6px;font-size:15px;color:var(--text-hi);">Project Timeline</h4>
+      <ul class="timeline">
+        <li><span class="dot"></span> Requirement Gathering — In Progress</li>
+        <li><span class="dot" style="opacity:.35;"></span> Design Phase — Pending</li>
+        <li><span class="dot" style="opacity:.35;"></span> Development — Pending</li>
+        <li><span class="dot" style="opacity:.35;"></span> Review &amp; Delivery — Pending</li>
+      </ul>
+
+      <div class="dash-actions">
+        <button class="btn btn-glass btn-sm" id="dashSupportBtn">Contact Support</button>
+        <a href="index.html#pricing" class="btn btn-glass btn-sm">View Plans</a>
+      </div>
+    </div>
+
+    <div class="glass-card">
+      <h4 style="font-size:15px;color:var(--text-hi);margin-bottom:6px;">Notifications</h4>
+      <ul class="timeline">
+        <li><span class="dot"></span> Your registration was received.</li>
+        <li><span class="dot"></span> Our team will contact you on WhatsApp shortly.</li>
+        <li><span class="dot"></span> Share your logo and brand colours to begin design.</li>
+      </ul>
+
+      <h4 style="font-size:15px;color:var(--text-hi);margin:22px 0 4px;">Upload Logo</h4>
+      <div class="upload-box"><span class="upload-label">Click to select your logo file (demo only)</span></div>
+
+      <h4 style="font-size:15px;color:var(--text-hi);margin:18px 0 4px;">Upload Images</h4>
+      <div class="upload-box"><span class="upload-label">Click to select business images (demo only)</span></div>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <h4 style="font-size:15px;color:var(--text-hi);margin-bottom:10px;">Project Requirements</h4>
+    <p style="font-size:13.5px;color:var(--text-low);">Add any specific pages, features or reference websites you'd like included. Send details directly on WhatsApp so nothing gets lost.</p>
+    <div class="dash-actions">
+      <a href="https://wa.me/918200415499?text=Hello%20Nayan%2C%20here%20are%20my%20project%20requirements%3A%20" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Send Requirements on WhatsApp</a>
+    </div>
+  </div>
+</main>
+
+<footer style="margin-top:60px;">
+  <div class="container footer-bottom">
+    <span>© 2026 NP Web Studio. All rights reserved.</span>
+    <span>Built by Nayan Prajapati — HTML, CSS &amp; JavaScript.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
